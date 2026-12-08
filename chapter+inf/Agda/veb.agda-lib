@@ -1,0 +1,3 @@
+name: chapterpinf
+include: . ../../foundation
+flags: --cubical --safe --guardedness

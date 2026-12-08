@@ -1,0 +1,3 @@
+name: chapterp13
+include: . ../../foundation
+flags: --cubical --safe --guardedness

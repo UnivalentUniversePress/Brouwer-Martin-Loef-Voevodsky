@@ -1,0 +1,4 @@
+-- Derived from the agda/cubical library (v0.8, MIT licence; see LICENSE).
+name: bmv-foundation
+include: .
+flags: --cubical --safe
