@@ -1,6 +1,6 @@
 # Brouwer, Martin-Löf, Voevodsky: Adventures in the Univalent Universe
 
-*by Andor Penzes and Thorsten Altenkirch*
+*by Andor Pénzes and Thorsten Altenkirch*
 
 A book introducing Homotopy Type Theory in the style of *Gödel, Escher, Bach*. Its
 chapters are ordered by h-level, from the contractible point (−2) up the infinite
@@ -11,11 +11,8 @@ Book page: <https://the-path-is-proof.com/>
 
 ## The book
 
-The PDF (full colour, with the chapter art) is attached to each
-[release](https://github.com/UnivalentUniversePress/Brouwer-Martin-Loef-Voevodsky/releases).
-The newest one is always at:
-
-<https://github.com/UnivalentUniversePress/Brouwer-Martin-Loef-Voevodsky/releases/latest/download/Brouwer-Martin-Loef-Voevodsky.pdf>
+The softcover and the two-volume hardcover are on Amazon; the
+[book page](https://the-path-is-proof.com/) links to your local store.
 
 ## Companion Agda code
 
